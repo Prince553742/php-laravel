@@ -1,0 +1,84 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+body { 
+    background-color: #f8f9fa; 
+    font-family: sans-serif; 
+    padding: 40px; 
+}
+
+.music-container { 
+    max-width: 900px; 
+    margin: auto; 
+}
+.music-card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 20px 30px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.song-title { 
+    font-size: 1.5rem; 
+    font-weight: 700; 
+    color: #111; 
+    margin-bottom: 2px; 
+}
+
+.song-artist { 
+    color: #555; 
+    font-size: 1rem; 
+}
+.song-genre { 
+    color: #888; 
+    font-size: 0.9rem; 
+    text-transform: uppercase; 
+    font-weight: 600; 
+}
+
+.add-music-link { 
+    color: #555; 
+    text-decoration: none; 
+    font-weight: 600; 
+    font-size: 0.9rem; 
+}
+
+
+.form-group { 
+    margin-bottom: 15px; 
+}
+
+label { display: block; margin-bottom: 5px; font-weight: bold; }
+
+input { width: 300px; 
+    padding: 8px; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+}
+
+.save-btn { 
+    background: #28a745; 
+    color: white; 
+    padding: 10px 20px; 
+    border: none; 
+    border-radius: 4px; 
+    cursor: pointer; 
+}
+
+.cancel-btn { 
+    color: #666; 
+    text-decoration: none; 
+    margin-left: 10px; 
+}
